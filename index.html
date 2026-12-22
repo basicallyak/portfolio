@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atharv Kulshreshtha — I turn ideas into things that work</title>
+<meta name="description" content="Atharv Kulshreshtha is a student product builder in India working across AI, software, electronics and design. Building Arthiq.">
+<meta property="og:title" content="Atharv Kulshreshtha">
+<meta property="og:description" content="Student product builder. AI, software, electronics, design. Building Arthiq.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f4bff">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232f4bff'/><text x='50' y='72' font-size='70' font-weight='900' text-anchor='middle' fill='white'>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('theme');
+    if (!t) t = 'light';
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#grid">Skip to content</a>
+<button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Toggle dark mode">
+  <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<div class="cursor" aria-hidden="true"></div>
+
+<!-- SECTION RAIL NAV -->
+<nav class="rail" aria-label="Section navigation">
+  <a href="#act1" data-num="01">Intro</a>
+  <a href="#act2" data-num="02">Builder</a>
+  <a href="#act3" data-num="03">Work</a>
+  <a href="#act4" data-num="04">Journey</a>
+  <a href="#act5" data-num="05">Beyond</a>
+  <a href="#act6" data-num="06">Contact</a>
+</nav>
+
+<main class="wrap" id="grid">
+
+  <!-- ============ ACT 01 — INTRODUCTION ============ -->
+  <section class="act" id="act1" aria-label="Introduction">
+    <div class="grid">
+      <section class="tile hero">
+        <div>
+          <p class="kicker">Student &middot; Product builder &middot; India</p>
+          <h1 class="name" id="name" aria-label="Atharv Kulshreshtha">
+            <span class="line" data-t="Atharv"></span>
+            <span class="line" data-t="Kulshreshtha"></span>
+          </h1>
+        </div>
+        <p class="lede">I turn ideas into things that work — apps, hardware, AI.</p>
+      <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
+        <circle cx="60" cy="60" r="58" fill="#ff5ca8" stroke="#000" stroke-width="3"/>
+        <text font-size="11.5" font-weight="800" fill="#000" dominant-baseline="middle">
+          <textPath href="#circ" textLength="276" lengthAdjust="spacingAndGlyphs">building arthiq right now &bull; building arthiq right now &bull;</textPath>
+        </text>
+        <rect x="49" y="49" width="22" height="22" fill="#000"/>
+      </svg>
+      </section>
+
+      <section class="tile clock">
+        <h2>India time</h2>
+        <p class="time" id="time" role="timer" aria-label="Current time in India">--:--:--</p>
+        <div class="pulse" aria-hidden="true"></div>
+      </section>
+
+      <section class="tile scrollhint" data-r="3">
+        <h2>Scroll to unfold</h2>
+        <p>This page tells a story in six acts. Take your time — everything reveals itself as you go.</p>
+        <div class="arrow" aria-hidden="true">&#8595;</div>
+      </section>
+    </div>
+  </section>
+
+  <!-- ============ ACT 02 — THE BUILDER ============ -->
+  <section class="act" id="act2" aria-label="What I build">
+    <div class="grid">
+      <header class="tile act-head builder-head">
+        <p class="act-num">02 — The Builder</p>
+        <h2>Five things I do. Each one, you can touch.</h2>
+        <p class="act-sub">No skill bars. Try each tile.</p>
+      </header>
+
+      <!-- Electronics: circuit playground -->
+      <section class="tile playground circuit-tile" data-r="-3">
+        <p class="tag">Electronics</p>
+        <h2>Circuit playground</h2>
+        <svg viewBox="0 0 220 150" class="circuit-svg" role="group" aria-label="Interactive circuit. Activate the four nodes to light the LED.">
+          <g class="traces" fill="none" stroke="#000" stroke-width="4">
+            <path class="trace" id="tr1" d="M10 25H70V70H120"/>
+            <path class="trace" id="tr2" d="M10 95H45V135H130"/>
+            <path class="trace" id="tr3" d="M190 20H150V60"/>
+            <path class="trace" id="tr4" d="M120 70H185V110H160"/>
+          </g>
+          <rect id="led" x="150" y="58" width="24" height="18" fill="#fff" stroke="#000" stroke-width="3"/>
+          <g class="nodes" fill="#ffe14d" stroke="#000" stroke-width="3">
+            <circle class="node" data-trace="tr1" cx="10" cy="25" r="7" tabindex="0" role="button" aria-label="Activate node 1"/>
+            <circle class="node" data-trace="tr2" cx="10" cy="95" r="7" tabindex="0" role="button" aria-label="Activate node 2"/>
+            <circle class="node" data-trace="tr3" cx="193" cy="20" r="7" tabindex="0" role="button" aria-label="Activate node 3"/>
+            <circle class="node" data-trace="tr4" cx="157" cy="110" r="7" tabindex="0" role="button" aria-label="Activate node 4"/>
+          </g>
+        </svg>
+        <p class="cap-static" id="circuitCap">Click a node to send current. Light all paths.</p>
+      </section>
+
+      <!-- Software: voxel playground -->
+      <section class="tile playground vox" id="voxTile" data-r="2">
+        <canvas id="vox" aria-label="3D voxel cube. Drag to rearrange, click to explode."></canvas>
+        <p class="tag">Software</p>
+        <p class="cap">Drag to spin. Click to blow it up.</p>
+      </section>
+
+      <!-- AI/ML: CNN playground -->
+      <section class="tile playground cnn" id="cnnTile" data-r="-2">
+        <p class="tag">AI & ML</p>
+        <h2>Neural network playground</h2>
+        <p class="mini">Click the robot pieces. Each signal travels through the layers and builds the output.</p>
+        <div class="cnn-pieces" id="cnnPieces" role="group" aria-label="Robot input pieces"></div>
+        <div class="cnn-row">
+          <svg class="cnn-svg" id="cnnSvg" viewBox="0 0 340 175" aria-hidden="true"></svg>
+          <svg class="cnn-robot" id="cnnRobot" viewBox="0 0 14 14" role="img" aria-label="Robot output, assembling as pieces are selected"></svg>
+        </div>
+        <div class="cnn-foot">
+          <div class="cnn-progress"><span id="cnnCount">0 / 6</span><div class="cnn-dots" id="cnnDots"></div></div>
+          <button type="button" id="cnnReset" class="cnn-reset">Reset</button>
+        </div>
+        <p class="cap-static">A visual metaphor — not a trained model.</p>
+      </section>
+
+      <!-- Product thinking: decision machine -->
+      <section class="tile playground decide" data-r="3">
+        <p class="tag">Product thinking</p>
+        <h2>The decision machine</h2>
+        <p class="mini">You want a &#8377;30,000 laptop. How do you pay?</p>
+        <div class="choices" role="group" aria-label="Choose a payment path">
+          <button class="choice" data-outcome="Pay &#8377;30,000 now. Zero extra cost. Savings take the hit.">Pay upfront</button>
+          <button class="choice" data-outcome="&#8377;10,000 now + 12 EMIs. Total ≈ &#8377;31,800.">EMI plan</button>
+          <button class="choice" data-outcome="Skip it for 3 months. Save &#8377;30,000, pay cash. No debt.">Wait & save</button>
+        </div>
+        <p class="outcome" id="outcome" aria-live="polite">Pick a path to see where it leads.</p>
+        <div class="meter" aria-hidden="true"><div id="meterFill"></div></div>
+        <p class="mini dim">This is a toy version of how Arthiq thinks. More below.</p>
+      </section>
+
+      <!-- Design: typography lab -->
+      <section class="tile playground typelab" data-r="-3">
+        <p class="tag">Design</p>
+        <h2>Typography lab</h2>
+        <p class="lab-word" id="labWord">BUILD</p>
+        <div class="lab-controls">
+          <label>Weight<input type="range" id="wghtCtl" min="200" max="800" value="400" aria-label="Font weight"></label>
+          <label>Width<input type="range" id="wdthCtl" min="75" max="100" value="85" aria-label="Font width"></label>
+          <label>Tracking<input type="range" id="trackCtl" min="-4" max="10" value="0" aria-label="Letter spacing"></label>
+        </div>
+        <p class="cap-static">Move your pointer across the word, or use the sliders.</p>
+      </section>
+
+      <!-- marquee kept from v2 as act divider -->
+      <section class="tile stack" aria-label="Tools I use">
+        <div class="marq">
+          <div class="track" id="marqTrack">
+            <span>React</span><i></i><span>Vite</span><i></i><span>Vercel</span><i></i>
+            <span>Gemini</span><i></i><span>FastAPI</span><i></i><span>Arduino</span><i></i>
+            <span>Python</span><i></i><span>Three.js</span><i></i>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- ============ ACT 03 — SELECTED WORK ============ -->
+  <section class="act" id="act3" aria-label="Selected work">
+    <div class="grid">
+      <header class="tile act-head work-head">
+        <p class="act-num">03 — Selected Work</p>
+        <h2>Four projects, room to breathe.</h2>
+        <p class="act-sub">Each one opens up. Click any card.</p>
+      </header>
+
+      <!-- Arthiq: story-first, four beats -->
+      <article class="tile project arthiq" data-case="arthiq" data-r="-4" tabindex="0" role="button" aria-label="Arthiq case study. Click or press Enter to open.">
+        <p class="tag">Fintech &middot; Founder</p>
+        <h2>Arthiq</h2>
+        <ol class="beats" id="arthiqBeats">
+          <li><b>Problem</b> Money decisions get treated as yes/no. They aren't.</li>
+          <li><b>Helps you</b> See where a purchase choice could lead — before you make it.</li>
+          <li><b>How</b> Upfront, down payment, or EMI. Each path shows affordability + outcome.</li>
+          <li><b>Built</b> Product direction, financial logic, AI co-pilot, UX.</li>
+        </ol>
+        <div class="phone" aria-hidden="true"><div class="phone-fill" id="phoneFill"></div><span class="phone-bar"></span></div>
+        <ul class="pills"><li>React</li><li>Vite</li><li>FastAPI</li><li>Gemini</li></ul>
+        <span class="open-hint">Open case study &#8594;</span>
+      </article>
+
+      <!-- InfraMind -->
+      <article class="tile project inframind" data-case="inframind" data-r="2" tabindex="0" role="button" aria-label="InfraMind case study. Click or press Enter to open.">
+        <p class="tag">ML &middot; Infrastructure</p>
+        <h2>InfraMind</h2>
+        <ol class="beats" id="infraBeats">
+          <li><b>Problem</b> Infrastructure fails before anyone sees it coming.</li>
+          <li><b>Approach</b> ML risk scores from infrastructure parameters.</li>
+          <li><b>Built</b> Regression prediction, risk indices, health reports.</li>
+          <li><b>Outcome</b> Regional first. National exhibition, Pune.</li>
+        </ol>
+        <svg viewBox="0 0 200 90" class="infra-svg" aria-hidden="true">
+          <path class="ilink" d="M20 45 H 80 M80 45 V 20 H 130 M80 45 V 70 H 130 M130 45 H 180 M80 45 H 130"/>
+          <circle class="inode" cx="20" cy="45" r="9"/>
+          <circle class="inode" cx="130" cy="20" r="9"/>
+          <circle class="inode" cx="130" cy="70" r="9"/>
+          <circle class="inode" cx="130" cy="45" r="9"/>
+          <circle class="inode" cx="180" cy="45" r="9"/>
+        </svg>
+        <span class="open-hint">Open case study &#8594;</span>
+      </article>
+
+      <!-- Smart Door Lock -->
+      <article class="tile project doorlock" data-case="doorlock" data-r="-2" tabindex="0" role="button" aria-label="Smart Door Lock case study. Click or press Enter to open.">
+        <p class="tag">Electronics &middot; Embedded</p>
+        <h2>Smart door lock</h2>
+        <p class="mini">Type the code on the keypad. Hint: the year Arthiq started.</p>
+        <div class="keypad" role="group" aria-label="Door lock keypad">
+          <output class="kp-screen" id="kpScreen" aria-live="polite">&#8212;&#8212;&#8212;&#8212;</output>
+          <div class="kp-grid">
+            <button class="key" data-k="1">1</button><button class="key" data-k="2">2</button><button class="key" data-k="3">3</button>
+            <button class="key" data-k="4">4</button><button class="key" data-k="5">5</button><button class="key" data-k="6">6</button>
+            <button class="key" data-k="7">7</button><button class="key" data-k="8">8</button><button class="key" data-k="9">9</button>
+            <button class="key" data-k="del" aria-label="Delete">&#9003;</button><button class="key" data-k="0">0</button><button class="key" data-k="go" aria-label="Submit">&#10003;</button>
+          </div>
+        </div>
+        <span class="open-hint">Open case study &#8594;</span>
+      </article>
+
+      <!-- Graphic Design -->
+      <article class="tile project design" data-case="design" data-r="3" tabindex="0" role="button" aria-label="Graphic design case study. Click or press Enter to open.">
+        <p class="tag">Visual design &middot; Freelance</p>
+        <h2>Graphic design</h2>
+        <p class="mini">Logos, planners, tees — Upwork, May 2025 to Jan 2026.</p>
+        <div class="flip" aria-hidden="true">
+          <div class="flip-inner">
+            <span class="flip-face">Aa</span>
+            <span class="flip-face back">Composition. Hierarchy. Type.</span>
+          </div>
+        </div>
+        <span class="open-hint">Open case study &#8594;</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ACT 04 — THE JOURNEY ============ -->
+  <section class="act" id="act4" aria-label="The journey">
+    <div class="tile act-head journey-head">
+      <p class="act-num">04 — The Journey</p>
+      <h2>Milestones, not a badge wall.</h2>
+      <p class="act-sub">Navigate your own pace.</p>
+    </div>
+    <div class="journey" id="journey">
+      <button class="jarrow" id="jPrev" aria-label="Previous milestone" aria-disabled="true">&#8592;</button>
+      <div class="jscroll" id="jScroll">
+        <ol class="journey-track" id="journeyTrack">
+          <li class="milestone tile"><b class="when">May 2025</b><p>Started freelance graphic design on Upwork — logos, planners, tees.</p></li>
+          <li class="milestone tile"><b class="when">RSBVP 2025–26</b><p>InfraMind takes first position at the regional level.</p></li>
+          <li class="milestone tile"><b class="when">Apr 2026</b><p>National exhibition in Pune. Judges recommended the project be considered for patenting.</p></li>
+          <li class="milestone tile"><b class="when">Jun 2026</b><p>Founded Arthiq — a financial decision-making platform.</p></li>
+          <li class="milestone tile"><b class="when">Aug–Oct 2026</b><p>YIIC 8.0 (Scaler School of Technology): top 1,000 selected. Ranked 4th among 3,000 for the startup idea, per my LinkedIn record. Certificate of Excellence.</p></li>
+          <li class="milestone tile"><b class="when">Oct 2026</b><p>Oracle Agentic AI Foundations Associate & Claude Academy AI Fluency.</p></li>
+        </ol>
+      </div>
+      <button class="jarrow" id="jNext" aria-label="Next milestone" aria-disabled="false">&#8594;</button>
+    </div>
+    <div class="jprogress" id="jProgress"><span id="jCount">1 / 6</span><div class="jdots" id="jDots"></div></div>
+  </section>
+
+  <!-- ============ ACT 05 — BEYOND THE WORK ============ -->
+  <section class="act" id="act5" aria-label="Beyond the work">
+    <div class="grid">
+      <header class="tile act-head beyond-head">
+        <p class="act-num">05 — Beyond the Work</p>
+        <h2>The person behind the projects.</h2>
+      </header>
+
+      <section class="tile music" data-r="-2">
+        <div class="music-head">
+          <p class="tag">Music</p>
+          <button type="button" class="sound-toggle" id="soundToggle" aria-pressed="false" aria-label="Enable guitar sound">
+            <span class="sound-icon" aria-hidden="true">&#9835;</span> Sound: off
+          </button>
+        </div>
+        <h2>Guitar</h2>
+        <p class="mini">Rock, alternative rock, lighter metal. Acoustic player.</p>
+        <div class="strings" id="strings">
+          <span class="string" tabindex="0" role="button" aria-label="Play string 1, low E"></span>
+          <span class="string" tabindex="0" role="button" aria-label="Play string 2, A"></span>
+          <span class="string" tabindex="0" role="button" aria-label="Play string 3, D"></span>
+          <span class="string" tabindex="0" role="button" aria-label="Play string 4, G"></span>
+          <span class="string" tabindex="0" role="button" aria-label="Play string 5, B"></span>
+          <span class="string" tabindex="0" role="button" aria-label="Play string 6, high E"></span>
+        </div>
+        <p class="cap-static">Strum across the strings.</p>
+      </section>
+
+      <section class="tile phil" data-r="2">
+        <p class="tag">How I build</p>
+        <h2>Build to understand</h2>
+        <p class="mini">A prototype reveals more than prolonged speculation. Break it, re-test it, revise assumptions.</p>
+      </section>
+
+      <section class="tile interests" data-r="-3">
+        <p class="tag">Always exploring</p>
+        <h2>Curiosity list</h2>
+        <ul class="pills">
+          <li>Agentic AI</li><li>Microcontrollers</li><li>Startups</li>
+          <li>Type</li><li>Interfaces</li><li>Electronics</li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <!-- ============ ACT 06 — CLOSING ============ -->
+  <section class="act" id="act6" aria-label="Contact">
+    <div class="grid">
+      <section class="tile closing">
+        <p class="act-num">06 — Say hi.</p>
+        <h2 class="bigword" id="bigWord" data-t="Say hi."></h2>
+        <p class="mini">Building something interesting, or just want to talk tech? My inbox is open.</p>
+        <a class="btn" id="cta" href="https://www.linkedin.com/in/atharv-kulshreshtha-961802389" target="_blank" rel="noopener">Message me on LinkedIn</a>
+        <p class="mini dim"><!-- EDIT: add your email or GitHub link here --></p>
+      </section>
+    </div>
+    <footer>&copy; 2026 Atharv Kulshreshtha &middot; Built with too many late nights and a soldering iron.</footer>
+  </section>
+
+</main>
+
+<!-- CASE STUDY MODAL -->
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal tile" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close case study">&#10005;</button>
+    <p class="tag" id="modalTag"></p>
+    <h2 id="modalTitle"></h2>
+    <div class="modal-body" id="modalBody"></div>
+    <ul class="pills" id="modalPills"></ul>
+  </div>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
